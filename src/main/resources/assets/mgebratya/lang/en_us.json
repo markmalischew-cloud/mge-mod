@@ -1,0 +1,22 @@
+{
+  "itemGroup.mgebratya": "MGE Brothers",
+  "entity.mgebratya.soldier": "MGE Soldier",
+  "item.mgebratya.soldier_egg": "Spawn Egg: MGE Soldier",
+  "entity.mgebratya.bomber": "MGE Bomber",
+  "item.mgebratya.bomber_egg": "Spawn Egg: MGE Bomber",
+  "entity.mgebratya.runner": "MGE Runner",
+  "item.mgebratya.runner_egg": "Spawn Egg: MGE Runner",
+  "entity.mgebratya.furry": "Furry",
+  "item.mgebratya.furry_egg": "Spawn Egg: Furry",
+  "item.mgebratya.whistle": "Train Whistle",
+  "item.mgebratya.medal": "MGE Medal",
+  "item.mgebratya.shake": "Protein Shake",
+  "chat.mgebratya.idle0": "Who wants to join the train?",
+  "chat.mgebratya.idle1": "Did you train today, bro?",
+  "chat.mgebratya.idle2": "Did you do your homework?",
+  "chat.mgebratya.furry0": "Meow! I mean woof!",
+  "chat.mgebratya.furry1": "Mind the tail.",
+  "chat.mgebratya.furry2": "Let me join the train!",
+  "chat.mgebratya.duel": "1v1 me, bro!",
+  "chat.mgebratya.train": "Choo choo! Wagons: %s"
+}

@@ -1,0 +1,22 @@
+{
+  "itemGroup.mgebratya": "МГЕ Братья",
+  "entity.mgebratya.soldier": "МГЕ Брат Солдат",
+  "item.mgebratya.soldier_egg": "Яйцо призыва: МГЕ Брат Солдат",
+  "entity.mgebratya.bomber": "МГЕ Брат Подрывник",
+  "item.mgebratya.bomber_egg": "Яйцо призыва: МГЕ Брат Подрывник",
+  "entity.mgebratya.runner": "МГЕ Брат Бегун",
+  "item.mgebratya.runner_egg": "Яйцо призыва: МГЕ Брат Бегун",
+  "entity.mgebratya.furry": "Фурри",
+  "item.mgebratya.furry_egg": "Яйцо призыва: Фурри",
+  "item.mgebratya.whistle": "Свисток паровозика",
+  "item.mgebratya.medal": "МГЕ медаль",
+  "item.mgebratya.shake": "Протеиновый коктейль",
+  "chat.mgebratya.idle0": "Кто в паровозик?",
+  "chat.mgebratya.idle1": "Брат, ты сегодня тренировался?",
+  "chat.mgebratya.idle2": "Артём, ты уроки сделал?",
+  "chat.mgebratya.furry0": "Мяу! То есть гав!",
+  "chat.mgebratya.furry1": "Не трогай хвост, только расчесал.",
+  "chat.mgebratya.furry2": "Возьмите меня в паровозик!",
+  "chat.mgebratya.duel": "Пошли на МГЕ, брат! Один на один!",
+  "chat.mgebratya.train": "Чух-чух! Вагонов в паровозике: %s"
+}
